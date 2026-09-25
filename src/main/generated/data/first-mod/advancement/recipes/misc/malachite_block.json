@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_malachite_shard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "first-mod:malachite_shard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "first-mod:malachite_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_malachite_shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "first-mod:malachite_block"
+    ]
+  }
+}

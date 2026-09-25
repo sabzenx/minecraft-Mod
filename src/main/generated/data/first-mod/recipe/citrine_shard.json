@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "citrine",
+  "ingredients": [
+    "first-mod:citrine_block"
+  ],
+  "result": {
+    "count": 4,
+    "id": "first-mod:citrine_shard"
+  }
+}

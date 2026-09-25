@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "malachite",
+  "ingredients": [
+    "first-mod:malachite_block"
+  ],
+  "result": {
+    "count": 4,
+    "id": "first-mod:malachite_shard"
+  }
+}
