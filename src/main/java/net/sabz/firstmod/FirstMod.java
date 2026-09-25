@@ -2,8 +2,8 @@ package net.sabz.firstmod;
 
 import net.fabricmc.api.ModInitializer;
 
-import net.minecraft.resources.Identifier;
 
+import net.sabz.firstmod.block.ModBlocks;
 import net.sabz.firstmod.item.ModItems;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -15,9 +15,6 @@ public class FirstMod implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.registeringModItems();
-	}
-
-	public static Identifier id(String path) {
-		return Identifier.fromNamespaceAndPath(MOD_ID, path);
+		ModBlocks.registeringModBlocks();
 	}
 }

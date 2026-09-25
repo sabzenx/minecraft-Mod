@@ -1,4 +1,7 @@
 {
   "item.first-mod.malachite_shard" : "Malachite Shard",
-  "item.first-mod.citrine_shard" : "Citrine Shard"
+  "item.first-mod.citrine_shard" : "Citrine Shard",
+
+  "block.first-mod.malachite_block" : "Malachite Block",
+  "block.first-mod.citrine_block" : "Citrine Block"
 }

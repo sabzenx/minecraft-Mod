@@ -1,5 +1,11 @@
 // 26.1.2	-999999999-01-01T00:00:00	First Mod/Model Definitions
+d12d6515e1c8ce6335d1e2f1387606437335090e assets/first-mod/blockstates/citrine_block.json
+cf1b46faacdca88ee033ceadb74fe8b7478bd6b1 assets/first-mod/blockstates/malachite_block.json
+4a0e1cd8211b3ca54a7c99fc89acbe6bc012616a assets/first-mod/items/citrine_block.json
 11b91ddf05a9583165a9828973538bc9edd1da06 assets/first-mod/items/citrine_shard.json
+844c0ae1d704f0573a5812b486123232c577983c assets/first-mod/items/malachite_block.json
 ebe95cec4700300d8944df7ad2005be1587bb08e assets/first-mod/items/malachite_shard.json
+db5cfdee32af574a620f845a510ade1b918b257e assets/first-mod/models/block/citrine_block.json
+a06bc2ccb8207891fc7c01ff3c69d809b59da4d7 assets/first-mod/models/block/malachite_block.json
 89084d75c74cb67609f0b148fb45f4d593e5a89e assets/first-mod/models/item/citrine_shard.json
 9a0dcb6cba9b430e1b91e2137c079c182f7863a7 assets/first-mod/models/item/malachite_shard.json
