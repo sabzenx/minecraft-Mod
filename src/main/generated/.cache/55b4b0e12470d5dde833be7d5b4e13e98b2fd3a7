@@ -1,11 +1,17 @@
 // 26.1.2	-999999999-01-01T00:00:00	First Mod/Model Definitions
 d12d6515e1c8ce6335d1e2f1387606437335090e assets/first-mod/blockstates/citrine_block.json
+db813dac012150e54da115ceeac99d45dfba1170 assets/first-mod/blockstates/citrine_cluster.json
 cf1b46faacdca88ee033ceadb74fe8b7478bd6b1 assets/first-mod/blockstates/malachite_block.json
+33059f045edb0257fb76ad71711729924b22f86d assets/first-mod/blockstates/malachite_cluster.json
 4a0e1cd8211b3ca54a7c99fc89acbe6bc012616a assets/first-mod/items/citrine_block.json
+169316cbf43f7c59c4fe23c85c20430c720ffe98 assets/first-mod/items/citrine_cluster.json
 11b91ddf05a9583165a9828973538bc9edd1da06 assets/first-mod/items/citrine_shard.json
 844c0ae1d704f0573a5812b486123232c577983c assets/first-mod/items/malachite_block.json
+4b37d630b6be7bdcfd624a32070e40d79fbfcfb1 assets/first-mod/items/malachite_cluster.json
 ebe95cec4700300d8944df7ad2005be1587bb08e assets/first-mod/items/malachite_shard.json
 db5cfdee32af574a620f845a510ade1b918b257e assets/first-mod/models/block/citrine_block.json
+79e6de6a93360f56a0b9773d280fed0e015077ac assets/first-mod/models/block/citrine_cluster.json
 a06bc2ccb8207891fc7c01ff3c69d809b59da4d7 assets/first-mod/models/block/malachite_block.json
+59ae9eff9dc9047acd4c556a3931c778429b6ea6 assets/first-mod/models/block/malachite_cluster.json
 89084d75c74cb67609f0b148fb45f4d593e5a89e assets/first-mod/models/item/citrine_shard.json
 9a0dcb6cba9b430e1b91e2137c079c182f7863a7 assets/first-mod/models/item/malachite_shard.json

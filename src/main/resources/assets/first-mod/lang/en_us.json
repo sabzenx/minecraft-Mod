@@ -3,5 +3,7 @@
   "item.first-mod.citrine_shard" : "Citrine Shard",
 
   "block.first-mod.malachite_block" : "Malachite Block",
-  "block.first-mod.citrine_block" : "Citrine Block"
+  "block.first-mod.citrine_block" : "Citrine Block",
+  "block.first-mod.malachite_cluster" : "Malachite Cluster",
+  "block.first-mod.citrine_cluster" : "Citrine Cluster"
 }

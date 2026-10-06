@@ -17,12 +17,16 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
         blockModelGenerators.createTrivialCube(ModBlocks.MALACHITE_BLOCK);
+        blockModelGenerators.createAmethystCluster(ModBlocks.MALACHITE_CLUSTER);
+
         blockModelGenerators.createTrivialCube(ModBlocks.CITRINE_BLOCK);
+        blockModelGenerators.createAmethystCluster(ModBlocks.CITRINE_CLUSTER);
     }
 
     @Override
     public void generateItemModels(ItemModelGenerators itemModelGenerators) {
         itemModelGenerators.generateFlatItem(ModItems.MALACHITE_SHARD, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.CITRINE_SHARD, ModelTemplates.FLAT_ITEM);
+
     }
 }
