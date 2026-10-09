@@ -28,7 +28,7 @@ public class ModBlocks {
             properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.YELLOW)));
 
     public static final Block MALACHITE_CLUSTER = registerBlock("malachite_cluster",
-            properties -> new AmethystClusterBlock(7.0f , 3.0f, properties
+            properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
                     .strength(1.5f)
                     .sound(SoundType.AMETHYST_CLUSTER)
                     .mapColor(DyeColor.ORANGE)
@@ -38,7 +38,7 @@ public class ModBlocks {
                     .pushReaction(PushReaction.DESTROY)));
 
     public static final Block CITRINE_CLUSTER = registerBlock("citrine_cluster",
-            properties -> new AmethystClusterBlock(7.0f , 3.0f, properties
+            properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
                     .strength(1.5f)
                     .sound(SoundType.AMETHYST_CLUSTER)
                     .mapColor(DyeColor.YELLOW)
