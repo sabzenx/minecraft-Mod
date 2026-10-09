@@ -1,4 +1,5 @@
 // 26.1.2	-999999999-01-01T00:00:00	First Mod/Block Loot Tables
 8879510ecc64c8a69b1d0c403717cf21fa5a6b9f data/first-mod/loot_table/blocks/citrine_block.json
+bb3e273881c6e97f02714b3252a2358cf9fd8ab2 data/first-mod/loot_table/blocks/citrine_cluster.json
 e3ce359dbe2b59b42e1bc8f4f842764035977da7 data/first-mod/loot_table/blocks/malachite_block.json
-13bf899ec8789a29913f801bcbb149d63c6b3682 data/first-mod/loot_table/blocks/malachite_cluster.json
+384daad8cc61e612d94b83a24435052bd9733ffa data/first-mod/loot_table/blocks/malachite_cluster.json

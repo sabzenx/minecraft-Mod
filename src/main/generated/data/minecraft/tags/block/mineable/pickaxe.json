@@ -1,6 +1,8 @@
 {
   "values": [
     "first-mod:citrine_block",
-    "first-mod:malachite_block"
+    "first-mod:malachite_block",
+    "first-mod:citrine_cluster",
+    "first-mod:malachite_cluster"
   ]
 }

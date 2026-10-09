@@ -17,6 +17,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
     protected void addTags(HolderLookup.Provider registries) {
         valueLookupBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(ModBlocks.CITRINE_BLOCK)
-                .add(ModBlocks.MALACHITE_BLOCK);
+                .add(ModBlocks.MALACHITE_BLOCK)
+                .add(ModBlocks.CITRINE_CLUSTER)
+                .add(ModBlocks.MALACHITE_CLUSTER);
     }
 }
