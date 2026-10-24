@@ -1,8 +1,16 @@
 {
   "values": [
-    "first-mod:citrine_block",
     "first-mod:malachite_block",
+    "first-mod:malachite_cluster",
+    "first-mod:budding_malachite",
+    "first-mod:large_malachite_bud",
+    "first-mod:medium_malachite_bud",
+    "first-mod:small_malachite_bud",
+    "first-mod:citrine_block",
     "first-mod:citrine_cluster",
-    "first-mod:malachite_cluster"
+    "first-mod:budding_citrine",
+    "first-mod:large_citrine_bud",
+    "first-mod:medium_citrine_bud",
+    "first-mod:small_citrine_bud"
   ]
 }

@@ -3,7 +3,17 @@
   "item.first-mod.citrine_shard" : "Citrine Shard",
 
   "block.first-mod.malachite_block" : "Malachite Block",
-  "block.first-mod.citrine_block" : "Citrine Block",
   "block.first-mod.malachite_cluster" : "Malachite Cluster",
-  "block.first-mod.citrine_cluster" : "Citrine Cluster"
+  "block.first-mod.budding_malachite" : "Budding Malachite",
+  "block.first-mod.large_malachite_bud" : "Large Malachite Bud",
+  "block.first-mod.medium_malachite_bud" : "Medium Malachite Bud",
+  "block.first-mod.small_malachite_bud" : "Small Malachite Bud",
+
+
+  "block.first-mod.citrine_block" : "Citrine Block",
+  "block.first-mod.citrine_cluster" : "Citrine Cluster",
+  "block.first-mod.budding_citrine" : "Budding Citrine",
+  "block.first-mod.large_citrine_bud" : "Large Citrine Bud",
+  "block.first-mod.medium_citrine_bud" : "Medium Citrine Bud",
+  "block.first-mod.small_citrine_bud" : "Small Citrine Bud"
 }

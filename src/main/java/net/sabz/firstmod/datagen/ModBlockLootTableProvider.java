@@ -30,10 +30,15 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
 
     @Override
     public void generate() {
-        dropSelf(ModBlocks.CITRINE_BLOCK);
+        // MALACHITE
         dropSelf(ModBlocks.MALACHITE_BLOCK);
         addCluster(ModBlocks.MALACHITE_CLUSTER, ModItems.MALACHITE_SHARD);
+        dropSelf(ModBlocks.BUDDING_MALACHITE);
+
+        // CITRINE
+        dropSelf(ModBlocks.CITRINE_BLOCK);
         addCluster(ModBlocks.CITRINE_CLUSTER, ModItems.CITRINE_SHARD);
+        dropSelf(ModBlocks.BUDDING_CITRINE);
 
     }
 

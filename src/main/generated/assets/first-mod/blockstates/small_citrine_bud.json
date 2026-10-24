@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "first-mod:block/small_citrine_bud",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "first-mod:block/small_citrine_bud",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "first-mod:block/small_citrine_bud",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "first-mod:block/small_citrine_bud",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "first-mod:block/small_citrine_bud"
+    },
+    "facing=west": {
+      "model": "first-mod:block/small_citrine_bud",
+      "x": 90,
+      "y": 270
+    }
+  }
+}
