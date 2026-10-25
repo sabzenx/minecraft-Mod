@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "first-mod:block/large_malachite_bud"
+    "model": "first-mod:item/medium_malachite_bud"
   }
 }
