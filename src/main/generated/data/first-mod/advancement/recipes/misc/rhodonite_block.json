@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_citrine_block": {
+    "has_rhodonite_shard": {
       "conditions": {
         "items": [
           {
-            "items": "first-mod:citrine_block"
+            "items": "first-mod:rhodonite_shard"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "first-mod:citrine_shard"
+        "recipe": "first-mod:rhodonite_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_citrine_block"
+      "has_rhodonite_shard"
     ]
   ],
   "rewards": {
     "recipes": [
-      "first-mod:citrine_shard"
+      "first-mod:rhodonite_block"
     ]
   }
 }

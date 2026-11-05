@@ -30,12 +30,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("malachite")
                         .save(output);
 
-                shapeless(RecipeCategory.MISC, ModItems.MALACHITE_SHARD, 4)
-                        .requires(ModBlocks.MALACHITE_BLOCK)
-                        .unlockedBy(getHasName(ModBlocks.MALACHITE_BLOCK), has(ModBlocks.MALACHITE_BLOCK))
-                        .group("malachite")
-                        .save(output);
-
                 shaped(RecipeCategory.MISC, ModBlocks.CITRINE_BLOCK)
                         .pattern("RR")
                         .pattern("RR")
@@ -44,17 +38,44 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("citrine")
                         .save(output);
 
-                shapeless(RecipeCategory.MISC, ModItems.CITRINE_SHARD, 4)
-                        .requires(ModBlocks.CITRINE_BLOCK)
-                        .unlockedBy(getHasName(ModBlocks.CITRINE_BLOCK), has(ModBlocks.CITRINE_BLOCK))
-                        .group("citrine")
+                shaped(RecipeCategory.MISC, ModBlocks.CELESTITE_BLOCK)
+                        .pattern("RR")
+                        .pattern("RR")
+                        .define('R',ModItems.CELESTITE_SHARD)
+                        .unlockedBy(getHasName(ModItems.CELESTITE_SHARD), has(ModItems.CELESTITE_SHARD))
+                        .group("celestite")
                         .save(output);
+
+                shaped(RecipeCategory.MISC, ModBlocks.CARNELIAN_BLOCK)
+                        .pattern("RR")
+                        .pattern("RR")
+                        .define('R',ModItems.CARNELIAN_SHARD)
+                        .unlockedBy(getHasName(ModItems.CARNELIAN_SHARD), has(ModItems.CARNELIAN_SHARD))
+                        .group("carnelian")
+                        .save(output);
+
+                shaped(RecipeCategory.MISC, ModBlocks.RHOCROS_BLOCK)
+                        .pattern("RR")
+                        .pattern("RR")
+                        .define('R',ModItems.RHOCROS_SHARD)
+                        .unlockedBy(getHasName(ModItems.RHOCROS_SHARD), has(ModItems.RHOCROS_SHARD))
+                        .group("rhocros")
+                        .save(output);
+
+                shaped(RecipeCategory.MISC, ModBlocks.RHODONITE_BLOCK)
+                        .pattern("RR")
+                        .pattern("RR")
+                        .define('R',ModItems.RHODONITE_SHARD)
+                        .unlockedBy(getHasName(ModItems.RHODONITE_SHARD), has(ModItems.RHODONITE_SHARD))
+                        .group("rhodonite")
+                        .save(output);
+
             }
         };
     }
 
     @Override
     public String getName() {
-        return "Sabz-Ores Recipes";
+        return "Sabz-Geode Recipes";
     }
 }

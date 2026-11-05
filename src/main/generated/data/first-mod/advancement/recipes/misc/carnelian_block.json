@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_malachite_block": {
+    "has_carnelian_shard": {
       "conditions": {
         "items": [
           {
-            "items": "first-mod:malachite_block"
+            "items": "first-mod:carnelian_shard"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "first-mod:malachite_shard"
+        "recipe": "first-mod:carnelian_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_malachite_block"
+      "has_carnelian_shard"
     ]
   ],
   "rewards": {
     "recipes": [
-      "first-mod:malachite_shard"
+      "first-mod:carnelian_block"
     ]
   }
 }

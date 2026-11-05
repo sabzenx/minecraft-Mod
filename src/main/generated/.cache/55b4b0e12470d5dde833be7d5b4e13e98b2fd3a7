@@ -1,6 +1,8 @@
 // 26.1.2	-999999999-01-01T00:00:00	First Mod/Model Definitions
 7dd3ba7673a828d9a98ea5fd92d06b52ef06df9f assets/first-mod/blockstates/budding_citrine.json
 0c7ada52d925cd4dbff282c3d934c14198e59c75 assets/first-mod/blockstates/budding_malachite.json
+90829df74853d912871b0e25186211488552f770 assets/first-mod/blockstates/carnelian_block.json
+2f70280661bcb536ca847f21f6332c4683c3b0f6 assets/first-mod/blockstates/celestite_block.json
 d12d6515e1c8ce6335d1e2f1387606437335090e assets/first-mod/blockstates/citrine_block.json
 db813dac012150e54da115ceeac99d45dfba1170 assets/first-mod/blockstates/citrine_cluster.json
 031b46daccdef78a233f76e402a4f691e5d8116c assets/first-mod/blockstates/large_citrine_bud.json
@@ -9,10 +11,16 @@ cf1b46faacdca88ee033ceadb74fe8b7478bd6b1 assets/first-mod/blockstates/malachite_
 33059f045edb0257fb76ad71711729924b22f86d assets/first-mod/blockstates/malachite_cluster.json
 3a91681b177e2ed82aae140132792bc0b540e0fc assets/first-mod/blockstates/medium_citrine_bud.json
 18295c87464de8396c925f6c1e39233c41783a90 assets/first-mod/blockstates/medium_malachite_bud.json
+0975762de009d5ec4493a1477a2725b20becb1d6 assets/first-mod/blockstates/rhocros_block.json
+dc565c4c5d5a928169b2a6e915a9430c204a6fb0 assets/first-mod/blockstates/rhodonite_block.json
 0a625764d757fb5bf508354c6c07841b3a593635 assets/first-mod/blockstates/small_citrine_bud.json
 570d80a76835a3176f77cbb33533bd68ae4be9ce assets/first-mod/blockstates/small_malachite_bud.json
 b9759e82f8bc62628e0d8d49197e84ae4b7e74ed assets/first-mod/items/budding_citrine.json
 48261b78ee60b159fb6f5ffe0437dc72f5d13ac1 assets/first-mod/items/budding_malachite.json
+5266875d8dde40fbdbb9bab9d32fbc85c862b6a2 assets/first-mod/items/carnelian_block.json
+14277a4b861dfeb0f16a4e9ab820357eceeb1e06 assets/first-mod/items/carnelian_shard.json
+9711abe3243e51aada46ecf52e193d2d5a2a9173 assets/first-mod/items/celestite_block.json
+4039ac3c372fc2838abd3b1b1a2ff9996cfb8b0e assets/first-mod/items/celestite_shard.json
 4a0e1cd8211b3ca54a7c99fc89acbe6bc012616a assets/first-mod/items/citrine_block.json
 169316cbf43f7c59c4fe23c85c20430c720ffe98 assets/first-mod/items/citrine_cluster.json
 11b91ddf05a9583165a9828973538bc9edd1da06 assets/first-mod/items/citrine_shard.json
@@ -23,10 +31,16 @@ e0e7a47e95dacc3ce481c31704bcdb39e4e7e701 assets/first-mod/items/large_citrine_bu
 ebe95cec4700300d8944df7ad2005be1587bb08e assets/first-mod/items/malachite_shard.json
 ce3b886e62447ddb73d252ad14e1ba2820dc61b3 assets/first-mod/items/medium_citrine_bud.json
 498cdf78334d9f9ab98484d35dedc27c8880b336 assets/first-mod/items/medium_malachite_bud.json
+5b2dec80350e6d94faf5def92cdb15288f11d836 assets/first-mod/items/rhocros_block.json
+b95613f37b1fb02fca835b7d0ff99dc37b9d30e4 assets/first-mod/items/rhocros_shard.json
+10d02c88f29449d3d48fb677bdafa2817364d0b2 assets/first-mod/items/rhodonite_block.json
+c1fcb4954561ccfc9e5195de1a86dae0ead925ff assets/first-mod/items/rhodonite_shard.json
 1e5d92adba29e8566bffcb64fb48e52ead24c63e assets/first-mod/items/small_citrine_bud.json
 406e8a25cbec6156ffce67be5a347f29d6bc8ec1 assets/first-mod/items/small_malachite_bud.json
 75fe57f3e61410b53aae5d4b52c035850079aa57 assets/first-mod/models/block/budding_citrine.json
 6e2bd5fd801735024cb0a559ee4c44006b5a88fd assets/first-mod/models/block/budding_malachite.json
+38f1e4778b3c145b1e55589fabd8145b7e435cb6 assets/first-mod/models/block/carnelian_block.json
+1dce9460b67a2a9407b619b2f4bf9ce920413ddf assets/first-mod/models/block/celestite_block.json
 db5cfdee32af574a620f845a510ade1b918b257e assets/first-mod/models/block/citrine_block.json
 79e6de6a93360f56a0b9773d280fed0e015077ac assets/first-mod/models/block/citrine_cluster.json
 268070f3853b1df0b9a60d5974bd0e0fae2a11f2 assets/first-mod/models/block/large_citrine_bud.json
@@ -35,7 +49,13 @@ a06bc2ccb8207891fc7c01ff3c69d809b59da4d7 assets/first-mod/models/block/malachite
 59ae9eff9dc9047acd4c556a3931c778429b6ea6 assets/first-mod/models/block/malachite_cluster.json
 948ce5119946d5237ad1de6fd064b73192fc5adf assets/first-mod/models/block/medium_citrine_bud.json
 43552b36ae12c3d287eee48d4d71f15b895445de assets/first-mod/models/block/medium_malachite_bud.json
+45a8cd029e2d9f274a4c62a7fc0f79d67a81fc6b assets/first-mod/models/block/rhocros_block.json
+4bef58a46d388734ea91648a5cf1d940164c5f5e assets/first-mod/models/block/rhodonite_block.json
 f31613589fcfd8b243fbdb57117425c537f8078d assets/first-mod/models/block/small_citrine_bud.json
 cecb0960f50aa7d55576a164be65f29c7ccfb619 assets/first-mod/models/block/small_malachite_bud.json
+eae7edaa4f4607066cfb84863d8b2eb81481ef8f assets/first-mod/models/item/carnelian_shard.json
+94fa94c66f052c2b3752134de054bd4779a87487 assets/first-mod/models/item/celestite_shard.json
 89084d75c74cb67609f0b148fb45f4d593e5a89e assets/first-mod/models/item/citrine_shard.json
 9a0dcb6cba9b430e1b91e2137c079c182f7863a7 assets/first-mod/models/item/malachite_shard.json
+198fa3b4eaefe2951f05160d8661e0d448c8387e assets/first-mod/models/item/rhocros_shard.json
+d513992c9db22d35a094922148f60432ccd50a88 assets/first-mod/models/item/rhodonite_shard.json

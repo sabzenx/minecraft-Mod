@@ -24,13 +24,13 @@ public class ModBlocks {
 
     // MALACHITE
     public static final Block MALACHITE_BLOCK = registerBlock("malachite_block",
-            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.ORANGE)));
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.GREEN)));
 
     public static final Block MALACHITE_CLUSTER = registerBlock("malachite_cluster",
             properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
                     .strength(1.5f)
                     .sound(SoundType.AMETHYST_CLUSTER)
-                    .mapColor(MapColor.COLOR_ORANGE)
+                    .mapColor(MapColor.COLOR_GREEN)
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 5)
@@ -41,7 +41,7 @@ public class ModBlocks {
     public static final Block LARGE_MALACHITE_BUD = registerBlock("large_malachite_bud",
             properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
                     .sound(SoundType.LARGE_AMETHYST_BUD)
-                    .mapColor(MapColor.COLOR_ORANGE)
+                    .mapColor(MapColor.COLOR_GREEN)
                     .strength(1.5F)
                     .forceSolidOn()
                     .noOcclusion()
@@ -51,7 +51,7 @@ public class ModBlocks {
     public static final Block MEDIUM_MALACHITE_BUD = registerBlock("medium_malachite_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
                     .sound(SoundType.MEDIUM_AMETHYST_BUD)
-                    .mapColor(MapColor.COLOR_ORANGE)
+                    .mapColor(MapColor.COLOR_GREEN)
                     .strength(1.5F)
                     .forceSolidOn()
                     .noOcclusion()
@@ -61,7 +61,7 @@ public class ModBlocks {
     public static final Block SMALL_MALACHITE_BUD = registerBlock("small_malachite_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
                     .sound(SoundType.SMALL_AMETHYST_BUD)
-                    .mapColor(MapColor.COLOR_ORANGE)
+                    .mapColor(MapColor.COLOR_GREEN)
                     .strength(1.5F)
                     .forceSolidOn()
                     .noOcclusion()
@@ -70,7 +70,7 @@ public class ModBlocks {
 
     public static final Block BUDDING_MALACHITE = registerBlock("budding_malachite",
             properties -> new BuddingGeodeBlock(properties
-                    .mapColor(MapColor.COLOR_ORANGE)
+                    .mapColor(MapColor.COLOR_GREEN)
                     .randomTicks()
                     .strength(1.5F)
                     .sound(SoundType.AMETHYST)
@@ -141,6 +141,21 @@ public class ModBlocks {
                     LARGE_CITRINE_BUD,
                     CITRINE_CLUSTER));
 
+    // CELESTITE
+    public static  final Block CELESTITE_BLOCK = registerBlock("celestite_block",
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.LIGHT_BLUE)));
+
+    // CARNELIAN
+    public static  final Block CARNELIAN_BLOCK = registerBlock("carnelian_block",
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.ORANGE)));
+
+    // RHOCROS
+    public static  final Block RHOCROS_BLOCK = registerBlock("rhocros_block",
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.PINK)));
+
+    // RHODONITE
+    public static  final Block RHODONITE_BLOCK = registerBlock("rhodonite_block",
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.RED)));
 
     private  static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply((BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(FirstMod.MOD_ID, name)))));
@@ -174,6 +189,18 @@ public class ModBlocks {
             output.accept(MEDIUM_CITRINE_BUD);
             output.accept(SMALL_CITRINE_BUD);
             output.accept(BUDDING_CITRINE);
+
+            // CELESTITE
+            output.accept(CELESTITE_BLOCK);
+
+            // CARNELIAN
+            output.accept(CARNELIAN_BLOCK);
+
+            // RHOCROS
+            output.accept(RHOCROS_BLOCK);
+
+            // RHODONITE
+            output.accept(RHODONITE_BLOCK);
         });
     }
 }

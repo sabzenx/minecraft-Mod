@@ -30,6 +30,17 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.BUDDING_CITRINE)
                 .add(ModBlocks.LARGE_CITRINE_BUD)
                 .add(ModBlocks.MEDIUM_CITRINE_BUD)
-                .add(ModBlocks.SMALL_CITRINE_BUD);
+                .add(ModBlocks.SMALL_CITRINE_BUD)
+                // CELESTITE
+                .add(ModBlocks.CELESTITE_BLOCK)
+
+                // CARNELIAN
+                .add(ModBlocks.CARNELIAN_BLOCK)
+
+                // RHOCROS
+                .add(ModBlocks.RHOCROS_BLOCK)
+
+                // RHODONITE
+                .add(ModBlocks.RHODONITE_BLOCK);
     }
 }

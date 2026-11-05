@@ -15,6 +15,10 @@ import java.util.function.Function;
 public class ModItems {
     public static final Item MALACHITE_SHARD = registerItem("malachite_shard", Item::new);
     public static final Item CITRINE_SHARD = registerItem("citrine_shard", Item::new);
+    public static final Item CELESTITE_SHARD = registerItem("celestite_shard", Item::new);
+    public static final Item CARNELIAN_SHARD = registerItem("carnelian_shard", Item::new);
+    public static final Item RHOCROS_SHARD = registerItem("rhocros_shard", Item::new);
+    public static final Item RHODONITE_SHARD = registerItem("rhodonite_shard", Item::new);
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(FirstMod.MOD_ID, name),
@@ -27,6 +31,10 @@ public class ModItems {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS).register(output -> {
             output.accept(MALACHITE_SHARD);
             output.accept(CITRINE_SHARD);
+            output.accept(CELESTITE_SHARD);
+            output.accept(CARNELIAN_SHARD);
+            output.accept(RHOCROS_SHARD);
+            output.accept(RHODONITE_SHARD);
         });
     }
 }

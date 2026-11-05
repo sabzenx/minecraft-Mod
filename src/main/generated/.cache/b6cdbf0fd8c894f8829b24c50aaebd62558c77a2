@@ -1,7 +1,11 @@
 // 26.1.2	-999999999-01-01T00:00:00	First Mod/Block Loot Tables
 fdc73e3088c325b23ee110fddbf2541e1673c2d3 data/first-mod/loot_table/blocks/budding_citrine.json
 67de669743fa54602bb367eeb234b06ac98ce653 data/first-mod/loot_table/blocks/budding_malachite.json
+a3c2ac441692d4ba7e1524c0678224228f134047 data/first-mod/loot_table/blocks/carnelian_block.json
+f2f7de5df053208c5c00ac2ee0d18587e0fa58f9 data/first-mod/loot_table/blocks/celestite_block.json
 8879510ecc64c8a69b1d0c403717cf21fa5a6b9f data/first-mod/loot_table/blocks/citrine_block.json
 bb3e273881c6e97f02714b3252a2358cf9fd8ab2 data/first-mod/loot_table/blocks/citrine_cluster.json
 e3ce359dbe2b59b42e1bc8f4f842764035977da7 data/first-mod/loot_table/blocks/malachite_block.json
 384daad8cc61e612d94b83a24435052bd9733ffa data/first-mod/loot_table/blocks/malachite_cluster.json
+e56a9d268b4cb89c4031eb5c626380d5a957879a data/first-mod/loot_table/blocks/rhocros_block.json
+f8a7d67bddfd01dfcbec766741c065b988993bb1 data/first-mod/loot_table/blocks/rhodonite_block.json

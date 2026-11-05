@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "rhodonite",
+  "key": {
+    "R": "first-mod:rhodonite_shard"
+  },
+  "pattern": [
+    "RR",
+    "RR"
+  ],
+  "result": {
+    "id": "first-mod:rhodonite_block"
+  }
+}

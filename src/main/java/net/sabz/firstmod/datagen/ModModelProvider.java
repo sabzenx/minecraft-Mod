@@ -31,12 +31,28 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createAmethystCluster(ModBlocks.LARGE_CITRINE_BUD);
         blockModelGenerators.createAmethystCluster(ModBlocks.MEDIUM_CITRINE_BUD);
         blockModelGenerators.createAmethystCluster(ModBlocks.SMALL_CITRINE_BUD);
+
+        // CELESTITE
+        blockModelGenerators.createTrivialCube(ModBlocks.CELESTITE_BLOCK);
+
+        // CARNELIAN
+        blockModelGenerators.createTrivialCube(ModBlocks.CARNELIAN_BLOCK);
+
+        // RHOCROS
+        blockModelGenerators.createTrivialCube(ModBlocks.RHOCROS_BLOCK);
+
+        // RHODONITE
+        blockModelGenerators.createTrivialCube(ModBlocks.RHODONITE_BLOCK);
     }
 
     @Override
     public void generateItemModels(ItemModelGenerators itemModelGenerators) {
         itemModelGenerators.generateFlatItem(ModItems.MALACHITE_SHARD, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.CITRINE_SHARD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.CELESTITE_SHARD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.CARNELIAN_SHARD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.RHOCROS_SHARD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.RHODONITE_SHARD, ModelTemplates.FLAT_ITEM);
 
     }
 }

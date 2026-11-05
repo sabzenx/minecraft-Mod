@@ -40,6 +40,18 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         addCluster(ModBlocks.CITRINE_CLUSTER, ModItems.CITRINE_SHARD);
         dropSelf(ModBlocks.BUDDING_CITRINE);
 
+        // CELESTITE
+        dropSelf(ModBlocks.CELESTITE_BLOCK);
+
+        // CARNELIAN
+        dropSelf(ModBlocks.CARNELIAN_BLOCK);
+
+        // RHOCROS
+        dropSelf(ModBlocks.RHOCROS_BLOCK);
+
+        // RHODONITE
+        dropSelf(ModBlocks.RHODONITE_BLOCK);
+
     }
 
     // custom helper meth which drops 2 shards when mined n 4 w pickaxe
