@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "first-mod:item/malachite_cluster"
+    "model": "first-mod:item/malachite/malachite_cluster"
   }
 }

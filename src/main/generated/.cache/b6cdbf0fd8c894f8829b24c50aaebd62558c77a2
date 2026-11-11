@@ -1,11 +1,19 @@
 // 26.1.2	-999999999-01-01T00:00:00	First Mod/Block Loot Tables
+cc1353c6aedb3afe8d46366c5ce9108907b4e4df data/first-mod/loot_table/blocks/budding_carnelian.json
+02d158bd585ed1fd8ffbbab1716de846e866bb05 data/first-mod/loot_table/blocks/budding_celestite.json
 fdc73e3088c325b23ee110fddbf2541e1673c2d3 data/first-mod/loot_table/blocks/budding_citrine.json
 67de669743fa54602bb367eeb234b06ac98ce653 data/first-mod/loot_table/blocks/budding_malachite.json
+4e9e792bafcccf68a5b42298d6cf70045f94c926 data/first-mod/loot_table/blocks/budding_rhocros.json
+a0ad106ce258bed482888d5c40714228aebf6cdb data/first-mod/loot_table/blocks/budding_rhodonite.json
 a3c2ac441692d4ba7e1524c0678224228f134047 data/first-mod/loot_table/blocks/carnelian_block.json
+dc12983487d08c960074d657c8441b8c476e444a data/first-mod/loot_table/blocks/carnelian_cluster.json
 f2f7de5df053208c5c00ac2ee0d18587e0fa58f9 data/first-mod/loot_table/blocks/celestite_block.json
+3f29efe5c2bf9701b43263b2d172f667eecbd882 data/first-mod/loot_table/blocks/celestite_cluster.json
 8879510ecc64c8a69b1d0c403717cf21fa5a6b9f data/first-mod/loot_table/blocks/citrine_block.json
 bb3e273881c6e97f02714b3252a2358cf9fd8ab2 data/first-mod/loot_table/blocks/citrine_cluster.json
 e3ce359dbe2b59b42e1bc8f4f842764035977da7 data/first-mod/loot_table/blocks/malachite_block.json
 384daad8cc61e612d94b83a24435052bd9733ffa data/first-mod/loot_table/blocks/malachite_cluster.json
 e56a9d268b4cb89c4031eb5c626380d5a957879a data/first-mod/loot_table/blocks/rhocros_block.json
+bea15bc1a944736bd4d990cd50cce6b9c3269ac0 data/first-mod/loot_table/blocks/rhocros_cluster.json
 f8a7d67bddfd01dfcbec766741c065b988993bb1 data/first-mod/loot_table/blocks/rhodonite_block.json
+e5184e039e7a02c5f9f19bbb7bc04f57ae77aa00 data/first-mod/loot_table/blocks/rhodonite_cluster.json

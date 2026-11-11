@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "first-mod:block/budding_citrine"
+    "all": "first-mod:block/citrine/budding_citrine"
   }
 }

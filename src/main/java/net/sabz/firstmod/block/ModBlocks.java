@@ -145,17 +145,237 @@ public class ModBlocks {
     public static  final Block CELESTITE_BLOCK = registerBlock("celestite_block",
             properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.LIGHT_BLUE)));
 
+    public static final Block CELESTITE_CLUSTER = registerBlock("celestite_cluster",
+            properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
+                    .strength(1.5f)
+                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .mapColor(MapColor.COLOR_LIGHT_BLUE)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 5)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    // THE BUDS 
+
+    public static final Block LARGE_CELESTITE_BUD = registerBlock("large_celestite_bud",
+            properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
+                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_LIGHT_BLUE)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 4)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block MEDIUM_CELESTITE_BUD = registerBlock("medium_celestite_bud",
+            properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
+                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_LIGHT_BLUE)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 2)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block SMALL_CELESTITE_BUD = registerBlock("small_celestite_bud",
+            properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
+                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_LIGHT_BLUE)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 1)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block BUDDING_CELESTITE = registerBlock("budding_celestite",
+            properties -> new BuddingGeodeBlock(properties
+                    .mapColor(MapColor.COLOR_LIGHT_BLUE)
+                    .randomTicks()
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .pushReaction(PushReaction.DESTROY),
+                    SMALL_CELESTITE_BUD,
+                    MEDIUM_CELESTITE_BUD,
+                    LARGE_CELESTITE_BUD,
+                    CELESTITE_CLUSTER));
+
     // CARNELIAN
     public static  final Block CARNELIAN_BLOCK = registerBlock("carnelian_block",
             properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.ORANGE)));
+
+    public static final Block CARNELIAN_CLUSTER = registerBlock("carnelian_cluster",
+            properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
+                    .strength(1.5f)
+                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 5)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    // THE BUDS
+
+    public static final Block LARGE_CARNELIAN_BUD = registerBlock("large_carnelian_bud",
+            properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
+                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 4)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block MEDIUM_CARNELIAN_BUD = registerBlock("medium_carnelian_bud",
+            properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
+                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 2)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block SMALL_CARNELIAN_BUD = registerBlock("small_carnelian_bud",
+            properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
+                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 1)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block BUDDING_CARNELIAN = registerBlock("budding_carnelian",
+            properties -> new BuddingGeodeBlock(properties
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .randomTicks()
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .pushReaction(PushReaction.DESTROY),
+                    SMALL_CARNELIAN_BUD,
+                    MEDIUM_CARNELIAN_BUD,
+                    LARGE_CARNELIAN_BUD,
+                    CARNELIAN_CLUSTER));
 
     // RHOCROS
     public static  final Block RHOCROS_BLOCK = registerBlock("rhocros_block",
             properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.PINK)));
 
+    public static final Block RHOCROS_CLUSTER = registerBlock("rhocros_cluster",
+            properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
+                    .strength(1.5f)
+                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .mapColor(MapColor.COLOR_PINK)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 5)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    // THE BUDS
+
+    public static final Block LARGE_RHOCROS_BUD = registerBlock("large_rhocros_bud",
+            properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
+                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_PINK)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 4)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block MEDIUM_RHOCROS_BUD = registerBlock("medium_rhocros_bud",
+            properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
+                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_PINK)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 2)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block SMALL_RHOCROS_BUD = registerBlock("small_rhocros_bud",
+            properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
+                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_PINK)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 1)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block BUDDING_RHOCROS = registerBlock("budding_rhocros",
+            properties -> new BuddingGeodeBlock(properties
+                    .mapColor(MapColor.COLOR_PINK)
+                    .randomTicks()
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .pushReaction(PushReaction.DESTROY),
+                    SMALL_RHOCROS_BUD,
+                    MEDIUM_RHOCROS_BUD,
+                    LARGE_RHOCROS_BUD,
+                    RHOCROS_CLUSTER));
+
     // RHODONITE
     public static  final Block RHODONITE_BLOCK = registerBlock("rhodonite_block",
             properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.RED)));
+
+    public static final Block RHODONITE_CLUSTER = registerBlock("rhodonite_cluster",
+            properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
+                    .strength(1.5f)
+                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .mapColor(MapColor.COLOR_RED)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 5)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    // THE BUDS
+
+    public static final Block LARGE_RHODONITE_BUD = registerBlock("large_rhodonite_bud",
+            properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
+                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_RED)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 4)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block MEDIUM_RHODONITE_BUD = registerBlock("medium_rhodonite_bud",
+            properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
+                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_RED)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 2)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block SMALL_RHODONITE_BUD = registerBlock("small_rhodonite_bud",
+            properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
+                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .mapColor(MapColor.COLOR_RED)
+                    .strength(1.5F)
+                    .forceSolidOn()
+                    .noOcclusion()
+                    .lightLevel(_ -> 1)
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block BUDDING_RHODONITE = registerBlock("budding_rhodonite",
+            properties -> new BuddingGeodeBlock(properties
+                    .mapColor(MapColor.COLOR_RED)
+                    .randomTicks()
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .pushReaction(PushReaction.DESTROY),
+                    SMALL_RHODONITE_BUD,
+                    MEDIUM_RHODONITE_BUD,
+                    LARGE_RHODONITE_BUD,
+                    RHODONITE_CLUSTER));
 
     private  static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply((BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(FirstMod.MOD_ID, name)))));
@@ -192,15 +412,35 @@ public class ModBlocks {
 
             // CELESTITE
             output.accept(CELESTITE_BLOCK);
+            output.accept(CELESTITE_CLUSTER);
+            output.accept(LARGE_CELESTITE_BUD);
+            output.accept(MEDIUM_CELESTITE_BUD);
+            output.accept(SMALL_CELESTITE_BUD);
+            output.accept(BUDDING_CELESTITE);
 
             // CARNELIAN
             output.accept(CARNELIAN_BLOCK);
+            output.accept(CARNELIAN_CLUSTER);
+            output.accept(LARGE_CARNELIAN_BUD);
+            output.accept(MEDIUM_CARNELIAN_BUD);
+            output.accept(SMALL_CARNELIAN_BUD);
+            output.accept(BUDDING_CARNELIAN);
 
             // RHOCROS
             output.accept(RHOCROS_BLOCK);
+            output.accept(RHOCROS_CLUSTER);
+            output.accept(LARGE_RHOCROS_BUD);
+            output.accept(MEDIUM_RHOCROS_BUD);
+            output.accept(SMALL_RHOCROS_BUD);
+            output.accept(BUDDING_RHOCROS);
 
             // RHODONITE
             output.accept(RHODONITE_BLOCK);
+            output.accept(RHODONITE_CLUSTER);
+            output.accept(LARGE_RHODONITE_BUD);
+            output.accept(MEDIUM_RHODONITE_BUD);
+            output.accept(SMALL_RHODONITE_BUD);
+            output.accept(BUDDING_RHODONITE);
         });
     }
 }

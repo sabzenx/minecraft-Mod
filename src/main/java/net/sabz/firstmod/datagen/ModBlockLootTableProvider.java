@@ -42,15 +42,23 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
 
         // CELESTITE
         dropSelf(ModBlocks.CELESTITE_BLOCK);
+        dropSelf(ModBlocks.BUDDING_CELESTITE);
+        addCluster(ModBlocks.CELESTITE_CLUSTER, ModItems.CELESTITE_SHARD);
 
         // CARNELIAN
         dropSelf(ModBlocks.CARNELIAN_BLOCK);
+        dropSelf(ModBlocks.BUDDING_CARNELIAN);
+        addCluster(ModBlocks.CARNELIAN_CLUSTER, ModItems.CARNELIAN_SHARD);
 
         // RHOCROS
         dropSelf(ModBlocks.RHOCROS_BLOCK);
+        dropSelf(ModBlocks.BUDDING_RHOCROS);
+        addCluster(ModBlocks.RHOCROS_CLUSTER, ModItems.RHOCROS_SHARD);
 
         // RHODONITE
         dropSelf(ModBlocks.RHODONITE_BLOCK);
+        dropSelf(ModBlocks.BUDDING_RHODONITE);
+        addCluster(ModBlocks.RHODONITE_CLUSTER, ModItems.RHODONITE_SHARD);
 
     }
 

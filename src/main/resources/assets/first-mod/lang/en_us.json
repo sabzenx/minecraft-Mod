@@ -22,7 +22,30 @@
   "block.first-mod.small_citrine_bud" : "Small Citrine Bud",
 
   "block.first-mod.celestite_block" : "Block of Celestite",
+  "block.first-mod.celestite_cluster" : "Celestite Cluster",
+  "block.first-mod.budding_celestite" : "Budding Celestite",
+  "block.first-mod.large_celestite_bud" : "Large Celestite Bud",
+  "block.first-mod.medium_celestite_bud" : "Medium Celestite Bud",
+  "block.first-mod.small_celestite_bud" : "Small Celestite Bud",
+
   "block.first-mod.carnelian_block" : "Block of Carnelian",
+  "block.first-mod.carnelian_cluster" : "Carnelian Cluster",
+  "block.first-mod.budding_carnelian" : "Budding Carnelian",
+  "block.first-mod.large_carnelian_bud" : "Large Carnelian Bud",
+  "block.first-mod.medium_carnelian_bud" : "Medium Carnelian Bud",
+  "block.first-mod.small_carnelian_bud" : "Small Carnelian Bud",
+
   "block.first-mod.rhocros_block" : "Block of Rhocros",
-  "block.first-mod.rhodonite_block" : "Block of Rhodonite"
+  "block.first-mod.rhocros_cluster" : "Rhocros Cluster",
+  "block.first-mod.budding_rhocros" : "Budding Rhocros",
+  "block.first-mod.large_rhocros_bud" : "Large Rhocros Bud",
+  "block.first-mod.medium_rhocros_bud" : "Medium Rhocros Bud",
+  "block.first-mod.small_rhocros_bud" : "Small Rhocros Bud",
+
+  "block.first-mod.rhodonite_block" : "Block of Rhodonite",
+  "block.first-mod.rhodonite_cluster" : "Rhodonite Cluster",
+  "block.first-mod.budding_rhodonite" : "Budding Rhodonite",
+  "block.first-mod.large_rhodonite_bud" : "Large Rhodonite Bud",
+  "block.first-mod.medium_rhodonite_bud" : "Medium Rhodonite Bud",
+  "block.first-mod.small_rhodonite_bud" : "Small Rhodonite Bud"
 }

@@ -1,7 +1,7 @@
 {
   "parent": "first-mod:item/geode_bud",
   "textures": {
-    "layer0": "first-mod:block/medium_malachite_bud"
+    "layer0": "first-mod:block/malachite/medium_malachite_bud"
   },
   "display": {
     "fixed": {

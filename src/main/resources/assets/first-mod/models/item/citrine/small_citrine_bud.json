@@ -1,7 +1,7 @@
 {
   "parent": "first-mod:item/geode_bud",
   "textures": {
-    "layer0": "first-mod:block/small_citrine_bud"
+    "layer0": "first-mod:block/citrine/small_citrine_bud"
   },
   "display": {
     "firstperson_righthand": {

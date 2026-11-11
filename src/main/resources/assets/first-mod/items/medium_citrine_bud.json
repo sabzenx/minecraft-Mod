@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "first-mod:item/medium_citrine_bud"
+    "model": "first-mod:item/citrine/medium_citrine_bud"
   }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "first-mod:item/citrine_cluster"
+    "model": "first-mod:item/citrine/citrine_cluster"
   }
 }
