@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "cross": "first-mod:block/rhodonite_cluster"
+    "cross": "first-mod:block/rhodonite/rhodonite_cluster"
   }
 }

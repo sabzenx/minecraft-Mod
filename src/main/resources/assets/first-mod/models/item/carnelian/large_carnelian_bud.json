@@ -1,0 +1,11 @@
+{
+  "parent": "first-mod:item/geode_bud",
+  "textures": {
+    "layer0": "first-mod:block/carnelian/large_carnelian_bud"
+  },
+  "display": {
+    "fixed": {
+      "translation": [ 0, 4, 0 ]
+    }
+  }
+}

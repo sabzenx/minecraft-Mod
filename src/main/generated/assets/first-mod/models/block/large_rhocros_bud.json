@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "cross": "first-mod:block/large_rhocros_bud"
+    "cross": "first-mod:block/rhocros/large_rhocros_bud"
   }
 }

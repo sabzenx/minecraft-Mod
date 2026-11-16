@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "first-mod:block/budding_carnelian"
+    "all": "first-mod:block/carnelian/budding_carnelian"
   }
 }

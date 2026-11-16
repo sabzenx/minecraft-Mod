@@ -1,0 +1,11 @@
+{
+  "parent": "first-mod:item/geode_bud",
+  "textures": {
+    "layer0": "first-mod:block/rhodonite/medium_rhodonite_bud"
+  },
+  "display": {
+    "fixed": {
+      "translation": [ 0, 6, 0 ]
+    }
+  }
+}

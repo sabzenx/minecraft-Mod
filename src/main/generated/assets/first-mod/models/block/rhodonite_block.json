@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "first-mod:block/rhodonite_block"
+    "all": "first-mod:block/rhodonite/rhodonite_block"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "cross": "first-mod:block/large_celestite_bud"
+    "cross": "first-mod:block/celestite/large_celestite_bud"
   }
 }

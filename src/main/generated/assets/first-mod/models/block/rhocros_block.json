@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "first-mod:block/rhocros_block"
+    "all": "first-mod:block/rhocros/rhocros_block"
   }
 }
