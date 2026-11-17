@@ -396,51 +396,51 @@ public class ModBlocks {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS).register(output -> {
             // MALACHITE
             output.accept(MALACHITE_BLOCK);
-            output.accept(MALACHITE_CLUSTER);
-            output.accept(LARGE_MALACHITE_BUD);
-            output.accept(MEDIUM_MALACHITE_BUD);
-            output.accept(SMALL_MALACHITE_BUD);
             output.accept(BUDDING_MALACHITE);
+            output.accept(SMALL_MALACHITE_BUD);
+            output.accept(MEDIUM_MALACHITE_BUD);
+            output.accept(LARGE_MALACHITE_BUD);
+            output.accept(MALACHITE_CLUSTER);
 
             // CITRINE
             output.accept(CITRINE_BLOCK);
-            output.accept(CITRINE_CLUSTER);
-            output.accept(LARGE_CITRINE_BUD);
-            output.accept(MEDIUM_CITRINE_BUD);
-            output.accept(SMALL_CITRINE_BUD);
             output.accept(BUDDING_CITRINE);
+            output.accept(SMALL_CITRINE_BUD);
+            output.accept(MEDIUM_CITRINE_BUD);
+            output.accept(LARGE_CITRINE_BUD);
+            output.accept(CITRINE_CLUSTER);
 
             // CELESTITE
             output.accept(CELESTITE_BLOCK);
-            output.accept(CELESTITE_CLUSTER);
-            output.accept(LARGE_CELESTITE_BUD);
-            output.accept(MEDIUM_CELESTITE_BUD);
-            output.accept(SMALL_CELESTITE_BUD);
             output.accept(BUDDING_CELESTITE);
+            output.accept(SMALL_CELESTITE_BUD);
+            output.accept(MEDIUM_CELESTITE_BUD);
+            output.accept(LARGE_CELESTITE_BUD);
+            output.accept(CELESTITE_CLUSTER);
 
             // CARNELIAN
             output.accept(CARNELIAN_BLOCK);
-            output.accept(CARNELIAN_CLUSTER);
-            output.accept(LARGE_CARNELIAN_BUD);
-            output.accept(MEDIUM_CARNELIAN_BUD);
-            output.accept(SMALL_CARNELIAN_BUD);
             output.accept(BUDDING_CARNELIAN);
+            output.accept(SMALL_CARNELIAN_BUD);
+            output.accept(MEDIUM_CARNELIAN_BUD);
+            output.accept(LARGE_CARNELIAN_BUD);
+            output.accept(CARNELIAN_CLUSTER);
 
             // RHOCROS
             output.accept(RHOCROS_BLOCK);
-            output.accept(RHOCROS_CLUSTER);
-            output.accept(LARGE_RHOCROS_BUD);
-            output.accept(MEDIUM_RHOCROS_BUD);
-            output.accept(SMALL_RHOCROS_BUD);
             output.accept(BUDDING_RHOCROS);
+            output.accept(SMALL_RHOCROS_BUD);
+            output.accept(MEDIUM_RHOCROS_BUD);
+            output.accept(LARGE_RHOCROS_BUD);
+            output.accept(RHOCROS_CLUSTER);
 
             // RHODONITE
             output.accept(RHODONITE_BLOCK);
-            output.accept(RHODONITE_CLUSTER);
-            output.accept(LARGE_RHODONITE_BUD);
-            output.accept(MEDIUM_RHODONITE_BUD);
-            output.accept(SMALL_RHODONITE_BUD);
             output.accept(BUDDING_RHODONITE);
+            output.accept(SMALL_RHODONITE_BUD);
+            output.accept(MEDIUM_RHODONITE_BUD);
+            output.accept(LARGE_RHODONITE_BUD);
+            output.accept(RHODONITE_CLUSTER);
         });
     }
 }
