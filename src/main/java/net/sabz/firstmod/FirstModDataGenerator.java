@@ -2,10 +2,11 @@ package net.sabz.firstmod;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
-import net.sabz.firstmod.datagen.ModBlockLootTableProvider;
-import net.sabz.firstmod.datagen.ModBlockTagsProvider;
-import net.sabz.firstmod.datagen.ModModelProvider;
-import net.sabz.firstmod.datagen.ModRecipeProvider;
+import net.minecraft.core.RegistrySetBuilder;
+import net.minecraft.core.registries.Registries;
+import net.sabz.firstmod.datagen.*;
+import net.sabz.firstmod.worldgen.ModConfiguredFeatures;
+import net.sabz.firstmod.worldgen.ModPlacedFeatures;
 
 public class FirstModDataGenerator implements DataGeneratorEntrypoint {
 	@Override
@@ -16,5 +17,12 @@ public class FirstModDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(ModBlockTagsProvider::new);
 		pack.addProvider(ModBlockLootTableProvider::new);
 		pack.addProvider(ModRecipeProvider::new);
+		pack.addProvider(ModRegistryDataProvider::new);
+	}
+
+	@Override
+	public void buildRegistry(RegistrySetBuilder registryBuilder) {
+		registryBuilder.add(Registries.CONFIGURED_FEATURE, ModConfiguredFeatures::bootstrap);
+		registryBuilder.add(Registries.PLACED_FEATURE, ModPlacedFeatures::bootstrap);
 	}
 }
