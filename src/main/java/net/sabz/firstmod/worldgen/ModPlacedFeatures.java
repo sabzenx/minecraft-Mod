@@ -25,22 +25,22 @@ public class ModPlacedFeatures {
         var configuredFeatures = context.lookup(Registries.CONFIGURED_FEATURE);
         //note to me - the rarity is like for the concurrent chunks it spawns in
         registerGeode(context, MALACHITE_GEODE_PLACED_KEY,
-                configuredFeatures.getOrThrow(ModConfiguredFeatures.MALACHITE_GEODE_KEY), 24);
+                configuredFeatures.getOrThrow(ModConfiguredFeatures.MALACHITE_GEODE_KEY), 32);
 
         registerGeode(context, CITRINE_GEODE_PLACED_KEY,
-                configuredFeatures.getOrThrow(ModConfiguredFeatures.CITRINE_GEODE_KEY), 24);
+                configuredFeatures.getOrThrow(ModConfiguredFeatures.CITRINE_GEODE_KEY), 28);
 
         registerGeode(context, CELESTITE_GEODE_PLACED_KEY,
-                configuredFeatures.getOrThrow(ModConfiguredFeatures.CELESTITE_GEODE_KEY), 30);
+                configuredFeatures.getOrThrow(ModConfiguredFeatures.CELESTITE_GEODE_KEY), 36);
 
         registerGeode(context, CARNELIAN_GEODE_PLACED_KEY,
                 configuredFeatures.getOrThrow(ModConfiguredFeatures.CARNELIAN_GEODE_KEY), 30);
 
         registerGeode(context, RHOCROS_GEODE_PLACED_KEY,
-                configuredFeatures.getOrThrow(ModConfiguredFeatures.RHOCROS_GEODE_KEY), 36);
+                configuredFeatures.getOrThrow(ModConfiguredFeatures.RHOCROS_GEODE_KEY), 34);
 
         registerGeode(context, RHODONITE_GEODE_PLACED_KEY,
-                configuredFeatures.getOrThrow(ModConfiguredFeatures.RHODONITE_GEODE_KEY), 36);
+                configuredFeatures.getOrThrow(ModConfiguredFeatures.RHODONITE_GEODE_KEY), 34);
     }
 
     private static void registerGeode(BootstrapContext<PlacedFeature> context, ResourceKey<PlacedFeature> key,
