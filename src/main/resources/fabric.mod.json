@@ -3,7 +3,7 @@
 	"id": "first-mod",
 	"version": "${version}",
 	"name": "First Mod",
-	"description": "This mod is going to be about ORES LIKE AMETHYST N COVES N SHARDS.",
+	"description": "This mod is going to be about ORES LIKE AMETHYST N GEODES N SHARDS.",
 	"authors": [
 		"Sabz"
 	],
@@ -26,7 +26,7 @@
 		"first-mod.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
+		"fabricloader": ">=0.19.2",
 		"minecraft": "~26.1.2",
 		"java": ">=25",
 		"fabric-api": "*"
