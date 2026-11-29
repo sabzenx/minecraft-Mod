@@ -22,9 +22,6 @@
 			"net.sabz.firstmod.FirstModDataGenerator"
 		]
 	},
-	"mixins": [
-		"first-mod.mixins.json"
-	],
 	"depends": {
 		"fabricloader": ">=0.19.2",
 		"minecraft": "~26.1.2",
