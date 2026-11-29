@@ -23,7 +23,7 @@ public class ModWorldGeneration {
         BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.CHERRY_GROVE, Biomes.DEEP_COLD_OCEAN, Biomes.TAIGA, Biomes.WARM_OCEAN),
                 GenerationStep.Decoration.UNDERGROUND_STRUCTURES, ModPlacedFeatures.RHOCROS_GEODE_PLACED_KEY);
 
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.MUSHROOM_FIELDS, Biomes.WINDSWEPT_HILLS, Biomes.DARK_FOREST),
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.MUSHROOM_FIELDS, Biomes.WINDSWEPT_GRAVELLY_HILLS, Biomes.DARK_FOREST),
                 GenerationStep.Decoration.UNDERGROUND_STRUCTURES, ModPlacedFeatures.RHODONITE_GEODE_PLACED_KEY);
     }
 }
