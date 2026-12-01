@@ -1,13 +1,13 @@
-// 26.1.2	-999999999-01-01T00:00:00	First Mod/Sabz-Geode Recipes
+// 26.2	-999999999-01-01T00:00:00	More Geodes/Sabz-Geode Recipes
 6feb1af5022502643f2048d932b296ed786a1d8d data/first-mod/advancement/recipes/misc/carnelian_block.json
 3f8787fbfc219900df757670c21a3cb69ba9445b data/first-mod/advancement/recipes/misc/celestite_block.json
 38dd474b9f17d3b899f423014a04d14b9fba9413 data/first-mod/advancement/recipes/misc/citrine_block.json
 f57082cfa38e09ed05ea1d2c752ade5572115fe4 data/first-mod/advancement/recipes/misc/malachite_block.json
 6a292be3ae841bfc4cbc47b31b43d3fd7f30c3c5 data/first-mod/advancement/recipes/misc/rhocros_block.json
 72a62dd8024547edd7d1bed6b1411cce0b1c3457 data/first-mod/advancement/recipes/misc/rhodonite_block.json
-e41abf00971643dd69cffa02d217ad494cfa5655 data/first-mod/recipe/carnelian_block.json
-87bf2ab1fc0392a90b0eef1e9d71d1e4540ebb01 data/first-mod/recipe/celestite_block.json
-b830cebe285e213d591d7610498f54979ac2b8ec data/first-mod/recipe/citrine_block.json
-20399004497a7a2bdf5ad670a127592378fe2ddf data/first-mod/recipe/malachite_block.json
-17829194547a7cb17db0f39ea88cebaef57cce50 data/first-mod/recipe/rhocros_block.json
-a9e25b5173ec7de336f91cd31eca37af7d2cc1b9 data/first-mod/recipe/rhodonite_block.json
+dab07d56fd05168c794e4ec1c7e6b2a238ddb3c2 data/first-mod/recipe/carnelian_block.json
+b7fe9f3e3476a59961f9c329d5f17d4bf01ddf3c data/first-mod/recipe/celestite_block.json
+1e77790735d3ec2c2982f22435b4585ff40cadf7 data/first-mod/recipe/citrine_block.json
+91841fb2de7b7325a917139ec1f8c7d16e8e6cb7 data/first-mod/recipe/malachite_block.json
+a98145c684c7ac222589dbca571b9fc997c6f89e data/first-mod/recipe/rhocros_block.json
+40df3134197d94d3c83b95ed0902576239840a9d data/first-mod/recipe/rhodonite_block.json

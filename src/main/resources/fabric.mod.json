@@ -2,8 +2,8 @@
 	"schemaVersion": 1,
 	"id": "first-mod",
 	"version": "${version}",
-	"name": "First Mod",
-	"description": "This mod is going to be about ORES LIKE AMETHYST N GEODES N SHARDS.",
+	"name": "More Geodes",
+	"description": "This mod adds geodes, clusters and blocks of crystals!.",
 	"authors": [
 		"Sabz"
 	],
@@ -24,7 +24,7 @@
 	},
 	"depends": {
 		"fabricloader": ">=0.19.2",
-		"minecraft": "~26.1.2",
+		"minecraft": "~26.2",
 		"java": ">=25",
 		"fabric-api": "*"
 	}

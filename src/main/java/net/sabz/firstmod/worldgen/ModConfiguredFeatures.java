@@ -1,5 +1,6 @@
 package net.sabz.firstmod.worldgen;
 
+import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.Identifier;
@@ -90,6 +91,7 @@ public class ModConfiguredFeatures {
                                       Block inner, Block budding,
                                       Block small, Block medium, Block large, Block cluster,
                                       Block middle, Block outer) {
+        HolderGetter<Block> blocks = context.lookup(Registries.BLOCK);
         register(context, key, Feature.GEODE, new GeodeConfiguration(
                 new GeodeBlockSettings(
                         BlockStateProvider.simple(Blocks.AIR),
@@ -99,8 +101,8 @@ public class ModConfiguredFeatures {
                         BlockStateProvider.simple(outer),
                         List.of(small.defaultBlockState(), medium.defaultBlockState(),
                                 large.defaultBlockState(), cluster.defaultBlockState()),
-                        BlockTags.FEATURES_CANNOT_REPLACE,
-                        BlockTags.GEODE_INVALID_BLOCKS),
+                        blocks.getOrThrow(BlockTags.FEATURES_CANNOT_REPLACE),
+                        blocks.getOrThrow(BlockTags.GEODE_INVALID_BLOCKS)),
                 new GeodeLayerSettings(1.7, 2.2, 3.2, 4.2),
                 new GeodeCrackSettings(0.95, 2.0, 2),
                 0.35, 0.083, true,
