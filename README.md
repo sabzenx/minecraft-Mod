@@ -6,4 +6,4 @@ For setup instructions, please see the [Fabric Documentation page](https://docs.
 
 ## Instruction
 
-Download fabric API as its a required dependency and the mod is only available in 26.1.2 currently.
+Download fabric API as its a required dependency and the mod is only available in 26.1.2 and 26.2 currently.

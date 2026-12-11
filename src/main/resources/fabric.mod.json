@@ -2,7 +2,7 @@
 	"schemaVersion": 1,
 	"id": "first-mod",
 	"version": "${version}",
-	"name": "More Geodes",
+	"name": "Geodify",
 	"description": "This mod adds geodes, clusters and blocks of crystals!.",
 	"authors": [
 		"Sabz"
