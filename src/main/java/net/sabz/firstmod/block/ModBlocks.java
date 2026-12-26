@@ -389,10 +389,6 @@ public class ModBlocks {
                         .setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(FirstMod.MOD_ID, name)))));
     }
 
-    public static ResourceKey<Block> getRK(Block block){
-        return BuiltInRegistries.BLOCK.getResourceKey(block).get();
-    }
-
 
     public static void registeringModBlocks() {
         FirstMod.LOGGER.info("Registering Mod Blocks for " + FirstMod.MOD_ID);

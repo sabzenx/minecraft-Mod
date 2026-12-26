@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "group": "rhocros",
   "key": {
     "R": "first-mod:rhocros_shard"
