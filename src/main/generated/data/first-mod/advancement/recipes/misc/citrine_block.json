@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "first-mod:citrine_block"
+        "recipes": "first-mod:citrine_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

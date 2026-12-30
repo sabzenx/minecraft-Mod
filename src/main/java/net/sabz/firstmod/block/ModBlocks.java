@@ -34,7 +34,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 5)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
         // THE BUDS
 
@@ -46,7 +46,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 4)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block MEDIUM_MALACHITE_BUD = registerBlock("medium_malachite_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
@@ -56,7 +56,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 2)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block SMALL_MALACHITE_BUD = registerBlock("small_malachite_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
@@ -66,7 +66,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 1)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block BUDDING_MALACHITE = registerBlock("budding_malachite",
             properties -> new BuddingGeodeBlock(properties
@@ -75,7 +75,7 @@ public class ModBlocks {
                     .strength(1.5F)
                     .sound(SoundType.AMETHYST)
                     .requiresCorrectToolForDrops()
-                    .pushReaction(PushReaction.DESTROY),
+                    .pushReaction(PushReaction.POPPED),
                     SMALL_MALACHITE_BUD,
                     MEDIUM_MALACHITE_BUD,
                     LARGE_MALACHITE_BUD,
@@ -94,7 +94,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 5)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     // THE BUDS
 
@@ -106,7 +106,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 4)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block MEDIUM_CITRINE_BUD = registerBlock("medium_citrine_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
@@ -116,7 +116,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 2)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block SMALL_CITRINE_BUD = registerBlock("small_citrine_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
@@ -126,7 +126,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 1)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block BUDDING_CITRINE = registerBlock("budding_citrine",
             properties -> new BuddingGeodeBlock(properties
@@ -135,7 +135,7 @@ public class ModBlocks {
                     .strength(1.5F)
                     .sound(SoundType.AMETHYST)
                     .requiresCorrectToolForDrops()
-                    .pushReaction(PushReaction.DESTROY),
+                    .pushReaction(PushReaction.POPPED),
                     SMALL_CITRINE_BUD,
                     MEDIUM_CITRINE_BUD,
                     LARGE_CITRINE_BUD,
@@ -153,7 +153,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 5)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     // THE BUDS 
 
@@ -165,7 +165,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 4)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block MEDIUM_CELESTITE_BUD = registerBlock("medium_celestite_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
@@ -175,7 +175,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 2)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block SMALL_CELESTITE_BUD = registerBlock("small_celestite_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
@@ -185,7 +185,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 1)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block BUDDING_CELESTITE = registerBlock("budding_celestite",
             properties -> new BuddingGeodeBlock(properties
@@ -194,7 +194,7 @@ public class ModBlocks {
                     .strength(1.5F)
                     .sound(SoundType.AMETHYST)
                     .requiresCorrectToolForDrops()
-                    .pushReaction(PushReaction.DESTROY),
+                    .pushReaction(PushReaction.POPPED),
                     SMALL_CELESTITE_BUD,
                     MEDIUM_CELESTITE_BUD,
                     LARGE_CELESTITE_BUD,
@@ -212,7 +212,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 5)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     // THE BUDS
 
@@ -224,7 +224,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 4)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block MEDIUM_CARNELIAN_BUD = registerBlock("medium_carnelian_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
@@ -234,7 +234,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 2)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block SMALL_CARNELIAN_BUD = registerBlock("small_carnelian_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
@@ -244,7 +244,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 1)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block BUDDING_CARNELIAN = registerBlock("budding_carnelian",
             properties -> new BuddingGeodeBlock(properties
@@ -253,7 +253,7 @@ public class ModBlocks {
                     .strength(1.5F)
                     .sound(SoundType.AMETHYST)
                     .requiresCorrectToolForDrops()
-                    .pushReaction(PushReaction.DESTROY),
+                    .pushReaction(PushReaction.POPPED),
                     SMALL_CARNELIAN_BUD,
                     MEDIUM_CARNELIAN_BUD,
                     LARGE_CARNELIAN_BUD,
@@ -271,7 +271,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 5)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     // THE BUDS
 
@@ -283,7 +283,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 4)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block MEDIUM_RHOCROS_BUD = registerBlock("medium_rhocros_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
@@ -293,7 +293,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 2)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block SMALL_RHOCROS_BUD = registerBlock("small_rhocros_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
@@ -303,7 +303,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 1)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block BUDDING_RHOCROS = registerBlock("budding_rhocros",
             properties -> new BuddingGeodeBlock(properties
@@ -312,7 +312,7 @@ public class ModBlocks {
                     .strength(1.5F)
                     .sound(SoundType.AMETHYST)
                     .requiresCorrectToolForDrops()
-                    .pushReaction(PushReaction.DESTROY),
+                    .pushReaction(PushReaction.POPPED),
                     SMALL_RHOCROS_BUD,
                     MEDIUM_RHOCROS_BUD,
                     LARGE_RHOCROS_BUD,
@@ -330,7 +330,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 5)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     // THE BUDS
 
@@ -342,7 +342,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 4)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block MEDIUM_RHODONITE_BUD = registerBlock("medium_rhodonite_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
@@ -352,7 +352,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 2)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block SMALL_RHODONITE_BUD = registerBlock("small_rhodonite_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
@@ -362,7 +362,7 @@ public class ModBlocks {
                     .forceSolidOn()
                     .noOcclusion()
                     .lightLevel(_ -> 1)
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block BUDDING_RHODONITE = registerBlock("budding_rhodonite",
             properties -> new BuddingGeodeBlock(properties
@@ -371,7 +371,7 @@ public class ModBlocks {
                     .strength(1.5F)
                     .sound(SoundType.AMETHYST)
                     .requiresCorrectToolForDrops()
-                    .pushReaction(PushReaction.DESTROY),
+                    .pushReaction(PushReaction.POPPED),
                     SMALL_RHODONITE_BUD,
                     MEDIUM_RHODONITE_BUD,
                     LARGE_RHODONITE_BUD,
@@ -387,6 +387,10 @@ public class ModBlocks {
         Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(FirstMod.MOD_ID, name),
                 new BlockItem(block, new Item.Properties().useBlockDescriptionPrefix()
                         .setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(FirstMod.MOD_ID, name)))));
+    }
+
+    public static ResourceKey<Block> getRK(Block block){
+        return BuiltInRegistries.BLOCK.getResourceKey(block).orElseThrow();
     }
 
 

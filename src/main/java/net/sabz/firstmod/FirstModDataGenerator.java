@@ -5,7 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 import net.minecraft.core.RegistrySetBuilder;
 import net.minecraft.core.registries.Registries;
 import net.sabz.firstmod.datagen.*;
-import net.sabz.firstmod.worldgen.ModConfiguredFeatures;
+import net.sabz.firstmod.worldgen.ModFeatures;
 import net.sabz.firstmod.worldgen.ModPlacedFeatures;
 
 public class FirstModDataGenerator implements DataGeneratorEntrypoint {
@@ -22,7 +22,7 @@ public class FirstModDataGenerator implements DataGeneratorEntrypoint {
 
 	@Override
 	public void buildRegistry(RegistrySetBuilder registryBuilder) {
-		registryBuilder.add(Registries.CONFIGURED_FEATURE, ModConfiguredFeatures::bootstrap);
+		registryBuilder.add(Registries.FEATURE, ModFeatures::bootstrap); // no more configured features anymore
 		registryBuilder.add(Registries.PLACED_FEATURE, ModPlacedFeatures::bootstrap);
 	}
 }

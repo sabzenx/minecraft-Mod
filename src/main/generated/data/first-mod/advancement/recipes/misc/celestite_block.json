@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "first-mod:celestite_block"
+        "recipes": "first-mod:celestite_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

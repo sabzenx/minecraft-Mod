@@ -1,10 +1,10 @@
-// 26.1.2	-999999999-01-01T00:00:00	Geodify/FirstMod Data Provider
-cc215bb50cfbb9e0b49464583731f09a9b0f7e72 data/first-mod/worldgen/configured_feature/carnelian_geode.json
-92ae49f605f2b5ad04cc1a1d31fad22bb96f8815 data/first-mod/worldgen/configured_feature/celestite_geode.json
-ac95d0851fdd11ad00eff7f6f6119dce5ea78d20 data/first-mod/worldgen/configured_feature/citrine_geode.json
-142fe21ca211cf5576f6202bf624d2aa4e2bdbe0 data/first-mod/worldgen/configured_feature/malachite_geode.json
-2526764e0997fa883c0cbf6e4bc59c831ccfac0b data/first-mod/worldgen/configured_feature/rhocros_geode.json
-58d8a096a019fdc1e7398376ed7af9b09b49b15b data/first-mod/worldgen/configured_feature/rhodonite_geode.json
+// 26.3	-999999999-01-01T00:00:00	Geodify/FirstMod Data Provider
+57aea5b699744f8f855c62d17b60c76312d9cc4e data/first-mod/worldgen/feature/carnelian_geode.json
+5f3610113f588ccd1e18fdd5b1343bce0ac120f2 data/first-mod/worldgen/feature/celestite_geode.json
+51a46a585ee8ff11c996874444a5aa7bbd070234 data/first-mod/worldgen/feature/citrine_geode.json
+45d3b22fb2a9f6bdf2c14ddfe15ae4b5da9156d6 data/first-mod/worldgen/feature/malachite_geode.json
+84813dd0f3578acc394ac4df6d1ba31e427b46c6 data/first-mod/worldgen/feature/rhocros_geode.json
+05df5ea69d1e67506dbb42c6998354fbda8fdc22 data/first-mod/worldgen/feature/rhodonite_geode.json
 a186df99a1a5066e3f59cebdcec0a6ded2c9725a data/first-mod/worldgen/placed_feature/carnelian_geode_placed.json
 9918ac2b7463752a22ca0ab01f5f6baf92fa1424 data/first-mod/worldgen/placed_feature/celestite_geode_placed.json
 b3a081b01b119c66e341110caba3d68c671bb57e data/first-mod/worldgen/placed_feature/citrine_geode_placed.json

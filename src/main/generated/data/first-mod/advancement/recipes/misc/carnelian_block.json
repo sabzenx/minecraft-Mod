@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "first-mod:carnelian_block"
+        "recipes": "first-mod:carnelian_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
