@@ -2,16 +2,16 @@
 	"schemaVersion": 1,
 	"id": "first-mod",
 	"version": "${version}",
-	"name": "More Geodes",
+	"name": "Geodify",
 	"description": "This mod adds geodes, clusters and blocks of crystals!.",
 	"authors": [
 		"Sabz"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
+		"homepage": "https://modrinth.com/mod/geodify",
 		"sources": ""
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/first-mod/icon.png",
 	"environment": "*",
 	"entrypoints": {

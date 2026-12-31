@@ -4,7 +4,7 @@ plugins {
 }
 
 base {
-	archivesName = "more-geodes"
+	archivesName = "geodify"
 }
 
 repositories {
