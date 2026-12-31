@@ -14,10 +14,10 @@ public class ModWorldGeneration {
         BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.DESERT, Biomes.PALE_GARDEN, Biomes.LUKEWARM_OCEAN),
                 GenerationStep.Decoration.UNDERGROUND_STRUCTURES, ModPlacedFeatures.CITRINE_GEODE_PLACED_KEY);
 
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.SNOWY_PLAINS, Biomes.ICE_SPIKES,Biomes.FROZEN_OCEAN, Biomes.FROZEN_PEAKS, Biomes.DEEP_FROZEN_OCEAN),
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.SNOWY_PLAINS, Biomes.ICE_SPIKES,Biomes.FROZEN_OCEAN, Biomes.FROZEN_PEAKS, Biomes.DEEP_FROZEN_OCEAN, Biomes.SNOWY_SLOPES, Biomes.ICE_CAVES),
                 GenerationStep.Decoration.UNDERGROUND_STRUCTURES, ModPlacedFeatures.CELESTITE_GEODE_PLACED_KEY);
 
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.BADLANDS, Biomes.ERODED_BADLANDS, Biomes.WOODED_BADLANDS),
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.BADLANDS, Biomes.ERODED_BADLANDS, Biomes.WOODED_BADLANDS, Biomes.DAPPLED_FOREST),
                 GenerationStep.Decoration.UNDERGROUND_STRUCTURES, ModPlacedFeatures.CARNELIAN_GEODE_PLACED_KEY);
 
         BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.CHERRY_GROVE, Biomes.DEEP_COLD_OCEAN, Biomes.TAIGA, Biomes.WARM_OCEAN),

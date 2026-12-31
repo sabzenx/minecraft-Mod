@@ -8,11 +8,10 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.AmethystClusterBlock;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -24,12 +23,12 @@ public class ModBlocks {
 
     // MALACHITE
     public static final Block MALACHITE_BLOCK = registerBlock("malachite_block",
-            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.GREEN)));
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK).mapColor(MapColor.COLOR_GREEN)));
 
     public static final Block MALACHITE_CLUSTER = registerBlock("malachite_cluster",
             properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
                     .strength(1.5f)
-                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .sound(BlockSoundSets.AMETHYST_CLUSTER)
                     .mapColor(MapColor.COLOR_GREEN)
                     .forceSolidOn()
                     .noOcclusion()
@@ -40,7 +39,7 @@ public class ModBlocks {
 
     public static final Block LARGE_MALACHITE_BUD = registerBlock("large_malachite_bud",
             properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
-                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .sound(BlockSoundSets.LARGE_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_GREEN)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -50,7 +49,7 @@ public class ModBlocks {
 
     public static final Block MEDIUM_MALACHITE_BUD = registerBlock("medium_malachite_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
-                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .sound(BlockSoundSets.MEDIUM_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_GREEN)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -60,7 +59,7 @@ public class ModBlocks {
 
     public static final Block SMALL_MALACHITE_BUD = registerBlock("small_malachite_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
-                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .sound(BlockSoundSets.SMALL_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_GREEN)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -73,7 +72,7 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_GREEN)
                     .randomTicks()
                     .strength(1.5F)
-                    .sound(SoundType.AMETHYST)
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)
                     .requiresCorrectToolForDrops()
                     .pushReaction(PushReaction.POPPED),
                     SMALL_MALACHITE_BUD,
@@ -84,12 +83,12 @@ public class ModBlocks {
     // CITRINE
 
     public static final Block CITRINE_BLOCK = registerBlock("citrine_block",
-            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.YELLOW)));
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK).mapColor(MapColor.COLOR_YELLOW)));
 
     public static final Block CITRINE_CLUSTER = registerBlock("citrine_cluster",
             properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
                     .strength(1.5f)
-                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .sound(BlockSoundSets.AMETHYST_CLUSTER)
                     .mapColor(MapColor.COLOR_YELLOW)
                     .forceSolidOn()
                     .noOcclusion()
@@ -100,7 +99,7 @@ public class ModBlocks {
 
     public static final Block LARGE_CITRINE_BUD = registerBlock("large_citrine_bud",
             properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
-                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .sound(BlockSoundSets.LARGE_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_YELLOW)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -110,7 +109,7 @@ public class ModBlocks {
 
     public static final Block MEDIUM_CITRINE_BUD = registerBlock("medium_citrine_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
-                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .sound(BlockSoundSets.MEDIUM_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_YELLOW)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -120,7 +119,7 @@ public class ModBlocks {
 
     public static final Block SMALL_CITRINE_BUD = registerBlock("small_citrine_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
-                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .sound(BlockSoundSets.SMALL_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_YELLOW)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -133,7 +132,7 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_YELLOW)
                     .randomTicks()
                     .strength(1.5F)
-                    .sound(SoundType.AMETHYST)
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)
                     .requiresCorrectToolForDrops()
                     .pushReaction(PushReaction.POPPED),
                     SMALL_CITRINE_BUD,
@@ -143,12 +142,12 @@ public class ModBlocks {
 
     // CELESTITE
     public static  final Block CELESTITE_BLOCK = registerBlock("celestite_block",
-            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.LIGHT_BLUE)));
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK).mapColor(MapColor.COLOR_LIGHT_BLUE)));
 
     public static final Block CELESTITE_CLUSTER = registerBlock("celestite_cluster",
             properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
                     .strength(1.5f)
-                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .sound(BlockSoundSets.AMETHYST_CLUSTER)
                     .mapColor(MapColor.COLOR_LIGHT_BLUE)
                     .forceSolidOn()
                     .noOcclusion()
@@ -159,7 +158,7 @@ public class ModBlocks {
 
     public static final Block LARGE_CELESTITE_BUD = registerBlock("large_celestite_bud",
             properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
-                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .sound(BlockSoundSets.LARGE_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_LIGHT_BLUE)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -169,7 +168,7 @@ public class ModBlocks {
 
     public static final Block MEDIUM_CELESTITE_BUD = registerBlock("medium_celestite_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
-                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .sound(BlockSoundSets.MEDIUM_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_LIGHT_BLUE)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -179,7 +178,7 @@ public class ModBlocks {
 
     public static final Block SMALL_CELESTITE_BUD = registerBlock("small_celestite_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
-                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .sound(BlockSoundSets.SMALL_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_LIGHT_BLUE)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -192,7 +191,7 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_LIGHT_BLUE)
                     .randomTicks()
                     .strength(1.5F)
-                    .sound(SoundType.AMETHYST)
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)
                     .requiresCorrectToolForDrops()
                     .pushReaction(PushReaction.POPPED),
                     SMALL_CELESTITE_BUD,
@@ -202,12 +201,12 @@ public class ModBlocks {
 
     // CARNELIAN
     public static  final Block CARNELIAN_BLOCK = registerBlock("carnelian_block",
-            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.ORANGE)));
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK).mapColor(MapColor.COLOR_ORANGE)));
 
     public static final Block CARNELIAN_CLUSTER = registerBlock("carnelian_cluster",
             properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
                     .strength(1.5f)
-                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .sound(BlockSoundSets.AMETHYST_CLUSTER)
                     .mapColor(MapColor.COLOR_ORANGE)
                     .forceSolidOn()
                     .noOcclusion()
@@ -218,7 +217,7 @@ public class ModBlocks {
 
     public static final Block LARGE_CARNELIAN_BUD = registerBlock("large_carnelian_bud",
             properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
-                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .sound(BlockSoundSets.LARGE_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_ORANGE)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -228,7 +227,7 @@ public class ModBlocks {
 
     public static final Block MEDIUM_CARNELIAN_BUD = registerBlock("medium_carnelian_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
-                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .sound(BlockSoundSets.MEDIUM_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_ORANGE)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -238,7 +237,7 @@ public class ModBlocks {
 
     public static final Block SMALL_CARNELIAN_BUD = registerBlock("small_carnelian_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
-                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .sound(BlockSoundSets.SMALL_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_ORANGE)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -251,7 +250,7 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_ORANGE)
                     .randomTicks()
                     .strength(1.5F)
-                    .sound(SoundType.AMETHYST)
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)
                     .requiresCorrectToolForDrops()
                     .pushReaction(PushReaction.POPPED),
                     SMALL_CARNELIAN_BUD,
@@ -261,12 +260,12 @@ public class ModBlocks {
 
     // RHOCROS
     public static  final Block RHOCROS_BLOCK = registerBlock("rhocros_block",
-            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.PINK)));
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK).mapColor(MapColor.COLOR_PINK)));
 
     public static final Block RHOCROS_CLUSTER = registerBlock("rhocros_cluster",
             properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
                     .strength(1.5f)
-                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .sound(BlockSoundSets.AMETHYST_CLUSTER)
                     .mapColor(MapColor.COLOR_PINK)
                     .forceSolidOn()
                     .noOcclusion()
@@ -277,7 +276,7 @@ public class ModBlocks {
 
     public static final Block LARGE_RHOCROS_BUD = registerBlock("large_rhocros_bud",
             properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
-                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .sound(BlockSoundSets.LARGE_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_PINK)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -287,7 +286,7 @@ public class ModBlocks {
 
     public static final Block MEDIUM_RHOCROS_BUD = registerBlock("medium_rhocros_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
-                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .sound(BlockSoundSets.MEDIUM_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_PINK)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -297,7 +296,7 @@ public class ModBlocks {
 
     public static final Block SMALL_RHOCROS_BUD = registerBlock("small_rhocros_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
-                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .sound(BlockSoundSets.SMALL_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_PINK)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -310,7 +309,7 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_PINK)
                     .randomTicks()
                     .strength(1.5F)
-                    .sound(SoundType.AMETHYST)
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)
                     .requiresCorrectToolForDrops()
                     .pushReaction(PushReaction.POPPED),
                     SMALL_RHOCROS_BUD,
@@ -320,12 +319,12 @@ public class ModBlocks {
 
     // RHODONITE
     public static  final Block RHODONITE_BLOCK = registerBlock("rhodonite_block",
-            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST).mapColor(DyeColor.RED)));
+            properties -> new Block(properties.strength(1.5f).requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK).mapColor(MapColor.COLOR_RED)));
 
     public static final Block RHODONITE_CLUSTER = registerBlock("rhodonite_cluster",
             properties -> new AmethystClusterBlock(7.0f , 10.0f, properties
                     .strength(1.5f)
-                    .sound(SoundType.AMETHYST_CLUSTER)
+                    .sound(BlockSoundSets.AMETHYST_CLUSTER)
                     .mapColor(MapColor.COLOR_RED)
                     .forceSolidOn()
                     .noOcclusion()
@@ -336,7 +335,7 @@ public class ModBlocks {
 
     public static final Block LARGE_RHODONITE_BUD = registerBlock("large_rhodonite_bud",
             properties -> new AmethystClusterBlock(5.0F, 10.0F, properties
-                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                    .sound(BlockSoundSets.LARGE_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_RED)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -346,7 +345,7 @@ public class ModBlocks {
 
     public static final Block MEDIUM_RHODONITE_BUD = registerBlock("medium_rhodonite_bud",
             properties -> new AmethystClusterBlock(4.0F, 10.0F, properties
-                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                    .sound(BlockSoundSets.MEDIUM_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_RED)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -356,7 +355,7 @@ public class ModBlocks {
 
     public static final Block SMALL_RHODONITE_BUD = registerBlock("small_rhodonite_bud",
             properties -> new AmethystClusterBlock(3.0F, 8.0F, properties
-                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                    .sound(BlockSoundSets.SMALL_AMETHYST_BUD)
                     .mapColor(MapColor.COLOR_RED)
                     .strength(1.5F)
                     .forceSolidOn()
@@ -369,7 +368,7 @@ public class ModBlocks {
                     .mapColor(MapColor.COLOR_RED)
                     .randomTicks()
                     .strength(1.5F)
-                    .sound(SoundType.AMETHYST)
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)
                     .requiresCorrectToolForDrops()
                     .pushReaction(PushReaction.POPPED),
                     SMALL_RHODONITE_BUD,
